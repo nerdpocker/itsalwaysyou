@@ -107,7 +107,7 @@ let W,H,P,gy,pts=[];
 function resize(){const d=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);ctx.imageSmoothingEnabled=false;
   P=Math.max(3,Math.min(7,Math.floor(Math.min(W,H*1.2)/100)));gy=Math.floor(H*.86);
   const s=Math.min(W*.9/34,H*.34/30),cx=W/2,cy=H*.2;pts=[];
- for(let i=0;i<N;i++){const t=(i+.5)/N*Math.PI*2,y=13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t),x=Math.cos(t)<0?Math.sign(Math.sin(t))*16*(y+17)/21:16*Math.pow(Math.sin(t),3);pts.push({x:Math.round(cx+x*s),y:Math.round(cy-(y+2.5)*s)})}
+  for(let i=0;i<N;i++){const t=(i+.5)/N*Math.PI*2,y=13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t),x=Math.cos(t)<0?Math.sign(Math.sin(t))*16*(y+17)/21:16*Math.pow(Math.sin(t),3);pts.push({x:Math.round(cx+x*s),y:Math.round(cy-(y+2.5)*s)})}}
 addEventListener("resize",resize);resize();
 
 /* sprites */
